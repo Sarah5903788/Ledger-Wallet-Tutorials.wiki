@@ -4,8 +4,6 @@ In case you already have Turbo (TURBO) crypto on a different wallet. Just follow
 
 <img height="243" width="700" alt="How to add Turbo (TURBO) to Ledger Live" src="https://howtoledger.com/wp-content/uploads/2025/03/1-119.png" />
 
-## **Please download the last update of Ledger Live Application:**
-
 **Please download the last update of Ledger Live Application:**
 --------------------------------------------------------------
 
